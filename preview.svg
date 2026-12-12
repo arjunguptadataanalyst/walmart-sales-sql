@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description"><title id="title">Two sales measures, two leaders</title><desc id="description">Sports and travel sold 36,099 units, 101 more than food and beverages. Food and beverages led in tax-inclusive sales at 2,653,773, rounded to the nearest whole unit of value.</desc><g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0.00" y="0" width="1200.00" height="720.00" rx="0" fill="#101b14"/>
+<rect x="52.00" y="53" width="8.00" height="10.00" rx="2" fill="#c5ff78"/>
+<rect x="64.00" y="43" width="8.00" height="20.00" rx="2" fill="#c5ff78"/>
+<rect x="76.00" y="33" width="8.00" height="30.00" rx="2" fill="#c5ff78"/>
+<text x="104" y="61" text-anchor="start" font-size="24" font-weight="650" fill="#c5ff78" letter-spacing="1.5">WALMART   /   SQL SERVER</text>
+<text x="1148" y="61" text-anchor="end" font-size="25" font-weight="600" fill="#c0d1c1" letter-spacing="0">Arjun Analyst</text>
+<text x="52" y="138" text-anchor="start" font-size="54" font-weight="700" fill="#f5f7ee" letter-spacing="-1.2">Two sales measures, two leaders</text>
+<text x="52" y="190" text-anchor="start" font-size="30" font-weight="500" fill="#c0d1c1" letter-spacing="0">Six product lines ranked across 2,000 sample invoices</text>
+<text x="52" y="259" text-anchor="start" font-size="22" font-weight="700" fill="#c0d1c1" letter-spacing="1.6">UNITS SOLD</text>
+<text x="1148" y="259" text-anchor="end" font-size="22" font-weight="700" fill="#c0d1c1" letter-spacing="1.6">SALES INCLUDING TAX</text>
+<path d="M 477,305 C 609,305 591,362 723,362" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,305 C 609,305 591,362 723,362" fill="none" stroke="#c5ff78" stroke-width="5"/>
+<circle cx="477" cy="305" r="8" fill="#c5ff78"/>
+<circle cx="723" cy="362" r="8" fill="#c5ff78"/>
+<text x="52" y="314" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Sports &amp; travel</text>
+<text x="454" y="315" text-anchor="end" font-size="28" font-weight="700" fill="#c5ff78" letter-spacing="0">36,099</text>
+<text x="748" y="371" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Sports &amp; travel</text>
+<text x="1148" y="372" text-anchor="end" font-size="28" font-weight="700" fill="#c5ff78" letter-spacing="0">2,631,390</text>
+<path d="M 477,362 C 609,362 591,305 723,305" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,362 C 609,362 591,305 723,305" fill="none" stroke="#68dbc2" stroke-width="5"/>
+<circle cx="477" cy="362" r="8" fill="#68dbc2"/>
+<circle cx="723" cy="305" r="8" fill="#68dbc2"/>
+<text x="52" y="371" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Food &amp; beverages</text>
+<text x="454" y="372" text-anchor="end" font-size="28" font-weight="700" fill="#68dbc2" letter-spacing="0">35,998</text>
+<text x="748" y="314" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Food &amp; beverages</text>
+<text x="1148" y="315" text-anchor="end" font-size="28" font-weight="700" fill="#68dbc2" letter-spacing="0">2,653,773</text>
+<path d="M 477,419 C 609,419 591,476 723,476" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,419 C 609,419 591,476 723,476" fill="none" stroke="#98bcac" stroke-width="5"/>
+<circle cx="477" cy="419" r="8" fill="#98bcac"/>
+<circle cx="723" cy="476" r="8" fill="#98bcac"/>
+<text x="52" y="428" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Fashion accessories</text>
+<text x="454" y="429" text-anchor="end" font-size="28" font-weight="700" fill="#98bcac" letter-spacing="0">33,878</text>
+<text x="748" y="485" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Fashion accessories</text>
+<text x="1148" y="486" text-anchor="end" font-size="28" font-weight="700" fill="#98bcac" letter-spacing="0">2,338,776</text>
+<path d="M 477,476 C 609,476 591,419 723,419" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,476 C 609,476 591,419 723,419" fill="none" stroke="#85adca" stroke-width="5"/>
+<circle cx="477" cy="476" r="8" fill="#85adca"/>
+<circle cx="723" cy="419" r="8" fill="#85adca"/>
+<text x="52" y="485" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Electronic accessories</text>
+<text x="454" y="486" text-anchor="end" font-size="28" font-weight="700" fill="#85adca" letter-spacing="0">33,682</text>
+<text x="748" y="428" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Electronic accessories</text>
+<text x="1148" y="429" text-anchor="end" font-size="28" font-weight="700" fill="#85adca" letter-spacing="0">2,396,533</text>
+<path d="M 477,533 C 609,533 591,533 723,533" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,533 C 609,533 591,533 723,533" fill="none" stroke="#c0d1c1" stroke-width="5"/>
+<circle cx="477" cy="533" r="8" fill="#c0d1c1"/>
+<circle cx="723" cy="533" r="8" fill="#c0d1c1"/>
+<text x="52" y="542" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Home &amp; lifestyle</text>
+<text x="454" y="543" text-anchor="end" font-size="28" font-weight="700" fill="#c0d1c1" letter-spacing="0">31,847</text>
+<text x="748" y="542" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Home &amp; lifestyle</text>
+<text x="1148" y="543" text-anchor="end" font-size="28" font-weight="700" fill="#c0d1c1" letter-spacing="0">2,182,346</text>
+<path d="M 477,590 C 609,590 591,590 723,590" fill="none" stroke="#101b14" stroke-width="13"/>
+<path d="M 477,590 C 609,590 591,590 723,590" fill="none" stroke="#c0d1c1" stroke-width="5"/>
+<circle cx="477" cy="590" r="8" fill="#c0d1c1"/>
+<circle cx="723" cy="590" r="8" fill="#c0d1c1"/>
+<text x="52" y="599" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Health &amp; beauty</text>
+<text x="454" y="600" text-anchor="end" font-size="28" font-weight="700" fill="#c0d1c1" letter-spacing="0">29,883</text>
+<text x="748" y="599" text-anchor="start" font-size="26" font-weight="500" fill="#f5f7ee" letter-spacing="0">Health &amp; beauty</text>
+<text x="1148" y="600" text-anchor="end" font-size="28" font-weight="700" fill="#c0d1c1" letter-spacing="0">2,072,009</text>
+<rect x="52.00" y="628" width="1096.00" height="2.00" rx="0" fill="#375543"/>
+<text x="52" y="680" text-anchor="start" font-size="27" font-weight="500" fill="#c0d1c1" letter-spacing="0">Sports &amp; travel led by 101 units. Food &amp; beverages led by 22,383 in sales value.</text>
+</g></svg>
