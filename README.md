@@ -45,4 +45,6 @@ The last two result sets show six category rows and a quality check with 2,000 i
 
 ## Data and publication notes
 
+You can also [download the 2,000 invoices on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql), with a description of every column. The first 1,000 rows are adapted from the public Supermarket Sales sample on Kaggle, and the other 1,000 are synthetic. More [free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html) are on my portfolio.
+
 This is an independent portfolio exercise using sample data. The name follows the exercise title. The figures are not company disclosures. I replaced invoice identifiers and preserved quantities, prices and transaction values. The publication version uses a configurable import folder, fixed-precision decimals and comparable branch totals. It also covers all branches and weekdays in the breakdowns.
