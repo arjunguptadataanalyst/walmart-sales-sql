@@ -72,7 +72,7 @@ SELECT * FROM WalmartSales
 -- QUERIES
 
 -- 1. How many unique cities does the data have?
-SELECT DISTINCT city FROM WalmartSales
+SELECT COUNT(DISTINCT City) AS Cities FROM WalmartSales
 
 -- 2. In which city is each branch located?
 SELECT DISTINCT branch, city FROM WalmartSales
@@ -142,10 +142,12 @@ HAVING SUM(quantity) > (
 )
 
 -- 13. What is the most common product line by gender?
-SELECT gender, productline, COUNT(*) AS count
-FROM WalmartSales
-GROUP BY gender, productline
-ORDER BY count DESC
+;WITH GenderLines AS (
+    SELECT Gender, ProductLine, COUNT(*) AS Invoices,
+           DENSE_RANK() OVER (PARTITION BY Gender ORDER BY COUNT(*) DESC) AS LineRank
+    FROM WalmartSales GROUP BY Gender, ProductLine
+)
+SELECT Gender, ProductLine, Invoices FROM GenderLines WHERE LineRank = 1 ORDER BY Gender;
 
 -- 14. What is the average rating of each product line?
 SELECT productline, ROUND(AVG(rating), 2) AS avg_rating
