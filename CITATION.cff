@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project or its data, please cite it as below. For rows 1 to 1,000, also credit the public Supermarket Sales sample."
+title: "Walmart Sales Dataset for SQL (2,000 Invoices)"
+type: dataset
+authors:
+  - family-names: Gupta
+    given-names: Arjun
+    alias: Arjun Analyst
+    website: "https://arjunguptadataanalyst.github.io/"
+date-released: "2026-12-31"
+url: "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql"
+repository-code: "https://github.com/arjunguptadataanalyst/walmart-sales-sql"
+abstract: "A practice dataset of 2,000 supermarket invoices for SQL. The first 1,000 rows are adapted from the public Supermarket Sales sample and the rest are synthetic. It contains no Walmart data."
+keywords:
+  - sql practice
+  - supermarket sales
+  - sql server
+  - window functions
