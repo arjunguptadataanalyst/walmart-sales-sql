@@ -8,6 +8,7 @@ authors:
     alias: Arjun Analyst
     website: "https://arjunguptadataanalyst.github.io/"
 date-released: "2026-12-31"
+doi: 10.34740/kaggle/dsv/25521260
 url: "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql"
 repository-code: "https://github.com/arjunguptadataanalyst/walmart-sales-sql"
 abstract: "A practice dataset of 2,000 supermarket invoices for SQL. The first 1,000 rows are adapted from the public Supermarket Sales sample and the rest are synthetic. It contains no Walmart data."
