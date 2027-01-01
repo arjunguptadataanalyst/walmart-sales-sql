@@ -51,6 +51,6 @@ This is an independent portfolio exercise using sample data. The name follows th
 
 ## How to cite
 
-Gupta, A. (2026). *Walmart Sales Dataset for SQL (2,000 Invoices)* [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql
+Gupta, A. (2026). *Walmart Sales Dataset for SQL (2,000 Invoices)* [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/25521260
 
 For rows 1 to 1,000, also credit the public Supermarket Sales sample.
